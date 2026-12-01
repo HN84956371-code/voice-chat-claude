@@ -7,3 +7,5 @@ __pycache__/
 dist/
 build/
 gen_manual.py
+# Claude Code per-user local settings (may contain approved commands/secrets)
+**/.claude/settings.local.json
